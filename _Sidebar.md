@@ -1,2 +1,3 @@
 ## vscode
 * [vscode markdown 使用](https://github.com/shangyueyue/blog-devtool/wiki/vscode-markdown-%E4%BD%BF%E7%94%A8)
+* [前端架构blog](https://github.com/shangyueyue/blog-devtool/wiki/%E5%89%8D%E7%AB%AF%E6%9E%B6%E6%9E%84blog)
