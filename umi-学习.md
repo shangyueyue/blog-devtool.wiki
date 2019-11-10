@@ -3,3 +3,4 @@
 * 三、umi block
 * 四、layout 不同的布局、动画
 * 五、滚动条管理
+* 六、svg
