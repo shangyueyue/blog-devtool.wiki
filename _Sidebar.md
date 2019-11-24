@@ -1,4 +1,5 @@
 ## vscode
+* [jest总结](https://github.com/shangyueyue/blog-devtool/wiki/jest-%E6%80%BB%E7%BB%93)
 * [ejs 语法](https://github.com/shangyueyue/blog-devtool/wiki/ejs-%E8%AF%AD%E6%B3%95)
 * [nvm node 版本管理](https://github.com/shangyueyue/blog-devtool/wiki/nvm-node-%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86)
 * [commit lint](https://github.com/shangyueyue/blog-devtool/wiki/commitlint)
